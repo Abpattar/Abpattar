@@ -41,12 +41,27 @@ I'm **Aditya**, an IoT student and developer based in India. I build at the inte
 
 ## Technology
 
-| Area | Tools |
-| :--- | :--- |
-| Languages | Python · TypeScript · JavaScript · Kotlin · Java · C · Dart |
-| Frontend &amp; mobile | React · Next.js · Tailwind CSS · Flutter · Android |
-| APIs &amp; data | FastAPI · Supabase · PostgreSQL · Firebase · SQLite |
-| Infrastructure | Linux · Docker · Git · GitHub Actions |
+<div align="center">
+
+<h4>Languages</h4>
+
+<img src="https://skillicons.dev/icons?i=python,ts,js,kotlin,java,c,dart&theme=dark" alt="Programming languages" />
+
+<h4>Frontend & Mobile Development</h4>
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css,flutter,androidstudio&theme=dark" alt="Frontend and mobile development" />
+
+<h4>Backend & Databases</h4>
+
+<img src="https://skillicons.dev/icons?i=fastapi,supabase,postgres,firebase,sqlite&theme=dark" alt="Backend and databases" />
+
+<h4>Infrastructure & Developer Tools</h4>
+
+<img src="https://skillicons.dev/icons?i=linux,docker,git,github,githubactions,vscode,neovim&theme=dark" alt="Infrastructure and developer tools" />
+
+</div>
+
+</details>
 
 ## GitHub activity
 
