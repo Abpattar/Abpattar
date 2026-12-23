@@ -61,13 +61,12 @@ I'm **Aditya**, an IoT student and developer based in India. I build at the inte
 
 </div>
 
-</details>
-
 ## GitHub activity
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Abpattar&amp;show_icons=true&amp;include_all_commits=true&amp;hide_border=true&amp;bg_color=151718&amp;title_color=d8fa79&amp;text_color=e6e7e0&amp;icon_color=d8fa79" width="49%" alt="GitHub contribution statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abpattar&amp;layout=compact&amp;hide_border=true&amp;bg_color=151718&amp;title_color=d8fa79&amp;text_color=e6e7e0" width="43%" alt="Most-used languages in public repositories" />
+
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abpattar&layout=compact&hide_border=true&bg_color=151718&title_color=d8fa79&text_color=e6e7e0" width="60%" alt="Most used languages" />
+
 </div>
 
 </details>
